@@ -1,0 +1,24 @@
+{
+"scope":"synthetic single-token key-value retrieval; grouped holdout",
+"model":{"dim":24,"heads":3,"hidden":48,"layers":1,"parameters":5677,"context":9},
+"settings":{"model_seed":42,"data_seed":42,"epochs":12,"batch":16,"learning_rate":0.003,"optimizer":"Adam clipped global gradient norm","updates":924},
+"initial_holdout":{"n":306,"loss":2.817640932,"accuracy":0.1405228758},
+"majority_with_laplace_prior":{"n":306,"loss":2.086869634,"accuracy":0.1078431373},
+"last_value_baseline_accuracy":0.4052287582,
+"uniform_value_guess_expected_accuracy":0.125,
+"history":[
+{"epoch":1,"train":{"n":1230,"loss":0.0234072992,"accuracy":1},"holdout":{"n":306,"loss":0.02361994572,"accuracy":1},"seconds":0.167955226},
+{"epoch":2,"train":{"n":1230,"loss":0.005916318921,"accuracy":1},"holdout":{"n":306,"loss":0.005954090918,"accuracy":1},"seconds":0.150927039},
+{"epoch":3,"train":{"n":1230,"loss":0.003132606189,"accuracy":1},"holdout":{"n":306,"loss":0.003155640708,"accuracy":1},"seconds":0.154148578},
+{"epoch":4,"train":{"n":1230,"loss":0.001972538835,"accuracy":1},"holdout":{"n":306,"loss":0.001990038247,"accuracy":1},"seconds":0.158702892},
+{"epoch":5,"train":{"n":1230,"loss":0.001365124196,"accuracy":1},"holdout":{"n":306,"loss":0.001377281686,"accuracy":1},"seconds":0.158431531},
+{"epoch":6,"train":{"n":1230,"loss":0.001006761652,"accuracy":1},"holdout":{"n":306,"loss":0.001015951652,"accuracy":1},"seconds":0.15119085},
+{"epoch":7,"train":{"n":1230,"loss":0.0007741702976,"accuracy":1},"holdout":{"n":306,"loss":0.0007808247478,"accuracy":1},"seconds":0.152011882},
+{"epoch":8,"train":{"n":1230,"loss":0.0006150289658,"accuracy":1},"holdout":{"n":306,"loss":0.0006202782786,"accuracy":1},"seconds":0.152842327},
+{"epoch":9,"train":{"n":1230,"loss":0.0005008761148,"accuracy":1},"holdout":{"n":306,"loss":0.0005051827485,"accuracy":1},"seconds":0.151746373},
+{"epoch":10,"train":{"n":1230,"loss":0.0004159723222,"accuracy":1},"holdout":{"n":306,"loss":0.0004195158214,"accuracy":1},"seconds":0.15834021},
+{"epoch":11,"train":{"n":1230,"loss":0.0003507661328,"accuracy":1},"holdout":{"n":306,"loss":0.0003537377291,"accuracy":1},"seconds":0.1579968},
+{"epoch":12,"train":{"n":1230,"loss":0.0002999283547,"accuracy":1},"holdout":{"n":306,"loss":0.000302470241,"accuracy":1},"seconds":0.164224448}
+],
+"total_seconds":1.87914718
+}

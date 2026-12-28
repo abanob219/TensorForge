@@ -1,0 +1,16 @@
+{
+"scope":"synthetic single-token key-value retrieval; grouped holdout",
+"model":{"dim":24,"heads":1,"hidden":48,"layers":1,"parameters":5677,"context":9},
+"settings":{"model_seed":17,"data_seed":17,"epochs":4,"batch":16,"learning_rate":0.003,"optimizer":"Adam clipped global gradient norm","updates":308},
+"initial_holdout":{"n":306,"loss":2.722704108,"accuracy":0.1045751634},
+"majority_with_laplace_prior":{"n":306,"loss":2.087824316,"accuracy":0.1078431373},
+"last_value_baseline_accuracy":0.4281045752,
+"uniform_value_guess_expected_accuracy":0.125,
+"history":[
+{"epoch":1,"train":{"n":1230,"loss":0.02226353884,"accuracy":1},"holdout":{"n":306,"loss":0.02196797217,"accuracy":1},"seconds":0.146801408},
+{"epoch":2,"train":{"n":1230,"loss":0.005342860976,"accuracy":1},"holdout":{"n":306,"loss":0.005321646296,"accuracy":1},"seconds":0.153817482},
+{"epoch":3,"train":{"n":1230,"loss":0.00280171933,"accuracy":1},"holdout":{"n":306,"loss":0.002792052983,"accuracy":1},"seconds":0.147634556},
+{"epoch":4,"train":{"n":1230,"loss":0.001753540164,"accuracy":1},"holdout":{"n":306,"loss":0.001747954915,"accuracy":1},"seconds":0.148749688}
+],
+"total_seconds":0.59715502
+}
