@@ -4,6 +4,10 @@
 
 The project is an AI-assisted educational engineering prototype. Its synthetic task is intentionally bounded: learn to retrieve one value token from a sequence of three key/value pairs. Neither DeepSeek nor another foundation model is trained, copied, bundled, or called. The objective is to make the mathematics and actual training mechanics understandable and testable.
 
+## Interactive browser inference
+
+Open the [offline transformer lab](docs/index.html) (download the HTML if viewing source on GitHub). It runs a JavaScript implementation of the forward pass with the actual exported weights from the default native C++ training run. Change slot values, inspect each attention head, and compare predictions with exact lookup. See the [demo and interview guide](docs/INTERVIEW_GUIDE.md) for native/JavaScript parity results and reproduction instructions.
+
 ## Quick start (macOS / Linux)
 
 Prerequisites: a C++17 compiler and Make. On macOS the Xcode Command Line Tools provide Clang; on Linux use GCC or Clang. Python 3 is only needed for the optional CLI integration tests and HTML report renderer.
@@ -128,4 +132,4 @@ Use the same `--data-seed` for evaluation as used at training time (read the rep
 - Training a large model like DeepSeek is far beyond this project. Its vocabulary, fixed slot layout, and target are synthetic; an exact symbolic lookup solves the task perfectly without ML.
 - 100% on this holdout means the small model learned this structured task. It is not evidence of language understanding, real-world accuracy, or robust generalization to new lengths, formats, or vocabulary.
 - No mixed precision, GPU kernels, KV cache, tokenizer for natural language, parallel training, distributed inference, corpus ingestion, or hosted service. Core computation is deliberately scalar C++ for inspectability.
-- No pretrained weights are included. The tiny model learns from a few hundred structured combinations. This is independent work built for educational exploration with AI assistance.
+- No pretrained foundation-model weights are included. The offline inference demo contains only the small trained synthetic-task inference weights, and the native project learns from a few hundred structured combinations. This is independent work built for educational exploration with AI assistance.
